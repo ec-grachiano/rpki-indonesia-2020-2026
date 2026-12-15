@@ -1,0 +1,538 @@
+{
+ "snapshots": [
+  "2020-01-01",
+  "2021-01-01",
+  "2022-01-01",
+  "2023-01-01",
+  "2024-01-01",
+  "2025-01-01",
+  "2026-01-01",
+  "2026-12-13"
+ ],
+ "latest": "2026-12-13",
+ "trend_ID": {
+  "4": {
+   "z": 194.59570226621165,
+   "p": 0.0,
+   "first": 0.050842886041807145,
+   "last": 0.9050385038503851,
+   "first_n": 14830,
+   "last_n": 22725
+  },
+  "6": {
+   "z": 73.82609042106718,
+   "p": 0.0,
+   "first": 0.02332535885167464,
+   "last": 0.9275256222547584,
+   "first_n": 1672,
+   "last_n": 4098
+  }
+ },
+ "compare_latest": [
+  {
+   "country": "MY",
+   "p_valid_ID": 0.9084740707601685,
+   "p_valid_other": 0.8159831756046267,
+   "chi2": 308.4328596071857,
+   "p": 4.793121359651545e-69,
+   "p_bonf": 2.3965606798257725e-68,
+   "cohen_h": 0.2720113411553773,
+   "n_other": 3804
+  },
+  {
+   "country": "SG",
+   "p_valid_ID": 0.9084740707601685,
+   "p_valid_other": 0.8565629228687416,
+   "chi2": 239.16323180141654,
+   "p": 5.98631605164946e-54,
+   "p_bonf": 2.9931580258247303e-53,
+   "cohen_h": 0.1621521253527458,
+   "n_other": 12563
+  },
+  {
+   "country": "TH",
+   "p_valid_ID": 0.9084740707601685,
+   "p_valid_other": 0.92234524782641,
+   "chi2": 21.731611163873374,
+   "p": 3.135812512020171e-06,
+   "p_bonf": 1.5679062560100855e-05,
+   "cohen_h": -0.049887488704528415,
+   "n_other": 13457
+  },
+  {
+   "country": "VN",
+   "p_valid_ID": 0.9084740707601685,
+   "p_valid_other": 0.9801584363663286,
+   "chi2": 1318.11342294832,
+   "p": 1.3090063590628723e-288,
+   "p_bonf": 6.545031795314361e-288,
+   "cohen_h": -0.3320369331142272,
+   "n_other": 27014
+  },
+  {
+   "country": "PH",
+   "p_valid_ID": 0.9084740707601685,
+   "p_valid_other": 0.9302325581395349,
+   "chi2": 32.77676499793712,
+   "p": 1.0337309873902759e-08,
+   "p_bonf": 5.168654936951379e-08,
+   "cohen_h": -0.08008266382277984,
+   "n_other": 6923
+  }
+ ],
+ "as_compare_latest": [
+  {
+   "country": "MY",
+   "p_ID": 0.8385786802030457,
+   "p_other": 0.7265625,
+   "chi2": 20.915956368345974,
+   "p": 4.798805750020307e-06,
+   "p_bonf": 2.3994028750101537e-05,
+   "cohen_h": 0.2736248374108423
+  },
+  {
+   "country": "SG",
+   "p_ID": 0.8385786802030457,
+   "p_other": 0.6431818181818182,
+   "chi2": 96.27852884751557,
+   "p": 9.980657634917586e-23,
+   "p_bonf": 4.990328817458793e-22,
+   "cohen_h": 0.4534632361941642
+  },
+  {
+   "country": "TH",
+   "p_ID": 0.8385786802030457,
+   "p_other": 0.8370044052863436,
+   "chi2": 0.0071975993387370495,
+   "p": 0.9323896528919122,
+   "p_bonf": 1,
+   "cohen_h": 0.00427048306702682
+  },
+  {
+   "country": "VN",
+   "p_ID": 0.8385786802030457,
+   "p_other": 0.868231046931408,
+   "chi2": 3.103571026375598,
+   "p": 0.07812075897187733,
+   "p_bonf": 0.3906037948593866,
+   "cohen_h": -0.0839328732183402
+  },
+  {
+   "country": "PH",
+   "p_ID": 0.8385786802030457,
+   "p_other": 0.8679653679653679,
+   "chi2": 2.6008887498965003,
+   "p": 0.10680380675745282,
+   "p_bonf": 0.5340190337872641,
+   "cohen_h": -0.08314773260187991
+  }
+ ],
+ "ID_as_latest": {
+  "n_as": 2955,
+  "adopters": 2478,
+  "full": 2187,
+  "with_invalid": 36,
+  "size_chi2": 78.96861147458645,
+  "size_p": 5.10798891280287e-17,
+  "size_dof": 3,
+  "cramers_v": 0.16347393182810188,
+  "mw_U": 754257.0,
+  "mw_p": 8.110460970403496e-23,
+  "median_routes_adopter": 2.0,
+  "median_routes_non": 2.0,
+  "share_routes_by_adopters": 0.9568564787914003
+ },
+ "ID_invalid_latest": {
+  "total": 102,
+  "length": 65,
+  "origin": 37
+ },
+ "global": [
+  {
+   "snapshot": "2020-01-01",
+   "ipver": 4,
+   "valid": 155220,
+   "invalid": 7733,
+   "notfound": 686992,
+   "id_as_routes": 14874,
+   "id_as_routes_unattributed": 119,
+   "n": 849945,
+   "p_valid": 0.18262358152586344,
+   "p_invalid": 0.009098235768196766,
+   "p_unattr": 0.00800053785128412
+  },
+  {
+   "snapshot": "2020-01-01",
+   "ipver": 6,
+   "valid": 19079,
+   "invalid": 1203,
+   "notfound": 62863,
+   "id_as_routes": 1533,
+   "id_as_routes_unattributed": 6,
+   "n": 83145,
+   "p_valid": 0.2294665945035781,
+   "p_invalid": 0.014468699260328342,
+   "p_unattr": 0.003913894324853229
+  },
+  {
+   "snapshot": "2021-01-01",
+   "ipver": 4,
+   "valid": 238777,
+   "invalid": 4148,
+   "notfound": 655209,
+   "id_as_routes": 15899,
+   "id_as_routes_unattributed": 133,
+   "n": 898134,
+   "p_valid": 0.2658589920880403,
+   "p_invalid": 0.004618464505296537,
+   "p_unattr": 0.008365305994087678
+  },
+  {
+   "snapshot": "2021-01-01",
+   "ipver": 6,
+   "valid": 33648,
+   "invalid": 773,
+   "notfound": 74244,
+   "id_as_routes": 1145,
+   "id_as_routes_unattributed": 3,
+   "n": 108665,
+   "p_valid": 0.3096489209957208,
+   "p_invalid": 0.007113606036902406,
+   "p_unattr": 0.0026200873362445414
+  },
+  {
+   "snapshot": "2022-01-01",
+   "ipver": 4,
+   "valid": 312656,
+   "invalid": 4064,
+   "notfound": 634965,
+   "id_as_routes": 17115,
+   "id_as_routes_unattributed": 205,
+   "n": 951685,
+   "p_valid": 0.32852887247356005,
+   "p_invalid": 0.004270320536732217,
+   "p_unattr": 0.011977797253870874
+  },
+  {
+   "snapshot": "2022-01-01",
+   "ipver": 6,
+   "valid": 53723,
+   "invalid": 1708,
+   "notfound": 94794,
+   "id_as_routes": 1711,
+   "id_as_routes_unattributed": 4,
+   "n": 150225,
+   "p_valid": 0.3576169079713763,
+   "p_invalid": 0.011369612248294225,
+   "p_unattr": 0.0023378141437755697
+  },
+  {
+   "snapshot": "2023-01-01",
+   "ipver": 4,
+   "valid": 397622,
+   "invalid": 5348,
+   "notfound": 574022,
+   "id_as_routes": 18059,
+   "id_as_routes_unattributed": 256,
+   "n": 976992,
+   "p_valid": 0.40698593233107333,
+   "p_invalid": 0.005473944515410566,
+   "p_unattr": 0.014175757240157263
+  },
+  {
+   "snapshot": "2023-01-01",
+   "ipver": 6,
+   "valid": 76311,
+   "invalid": 1725,
+   "notfound": 103756,
+   "id_as_routes": 2507,
+   "id_as_routes_unattributed": 18,
+   "n": 181792,
+   "p_valid": 0.41977094701637035,
+   "p_invalid": 0.009488866396761133,
+   "p_unattr": 0.007179896290386917
+  },
+  {
+   "snapshot": "2024-01-01",
+   "ipver": 4,
+   "valid": 462706,
+   "invalid": 4195,
+   "notfound": 526546,
+   "id_as_routes": 18850,
+   "id_as_routes_unattributed": 349,
+   "n": 993447,
+   "p_valid": 0.46575811291392494,
+   "p_invalid": 0.0042226711641386,
+   "p_unattr": 0.018514588859416446
+  },
+  {
+   "snapshot": "2024-01-01",
+   "ipver": 6,
+   "valid": 110538,
+   "invalid": 1709,
+   "notfound": 97115,
+   "id_as_routes": 3614,
+   "id_as_routes_unattributed": 15,
+   "n": 209362,
+   "p_valid": 0.5279754683275857,
+   "p_invalid": 0.008162894890190196,
+   "p_unattr": 0.004150525733259546
+  },
+  {
+   "snapshot": "2025-01-01",
+   "ipver": 4,
+   "valid": 554203,
+   "invalid": 2678,
+   "notfound": 477752,
+   "id_as_routes": 20325,
+   "id_as_routes_unattributed": 396,
+   "n": 1034633,
+   "p_valid": 0.5356517721742878,
+   "p_invalid": 0.0025883574175577235,
+   "p_unattr": 0.01948339483394834
+  },
+  {
+   "snapshot": "2025-01-01",
+   "ipver": 6,
+   "valid": 133046,
+   "invalid": 5196,
+   "notfound": 97238,
+   "id_as_routes": 3021,
+   "id_as_routes_unattributed": 14,
+   "n": 235480,
+   "p_valid": 0.56499915067097,
+   "p_invalid": 0.022065568201121114,
+   "p_unattr": 0.004634227077126779
+  },
+  {
+   "snapshot": "2026-01-01",
+   "ipver": 4,
+   "valid": 641712,
+   "invalid": 2298,
+   "notfound": 433139,
+   "id_as_routes": 21490,
+   "id_as_routes_unattributed": 513,
+   "n": 1077149,
+   "p_valid": 0.595750448638025,
+   "p_invalid": 0.0021334095840036984,
+   "p_unattr": 0.02387156817124244
+  },
+  {
+   "snapshot": "2026-01-01",
+   "ipver": 6,
+   "valid": 156771,
+   "invalid": 1488,
+   "notfound": 93994,
+   "id_as_routes": 3669,
+   "id_as_routes_unattributed": 31,
+   "n": 252253,
+   "p_valid": 0.6214831934605337,
+   "p_invalid": 0.005898839657011017,
+   "p_unattr": 0.008449168710820387
+  },
+  {
+   "snapshot": "2026-12-13",
+   "ipver": 4,
+   "valid": 838340,
+   "invalid": 10392,
+   "notfound": 335356,
+   "id_as_routes": 23381,
+   "id_as_routes_unattributed": 687,
+   "n": 1184088,
+   "p_valid": 0.7080048104532771,
+   "p_invalid": 0.008776374728905283,
+   "p_unattr": 0.02938283221419101
+  },
+  {
+   "snapshot": "2026-12-13",
+   "ipver": 6,
+   "valid": 233079,
+   "invalid": 1026,
+   "notfound": 45702,
+   "id_as_routes": 4155,
+   "id_as_routes_unattributed": 46,
+   "n": 279807,
+   "p_valid": 0.8329991744309471,
+   "p_invalid": 0.003666813196238836,
+   "p_unattr": 0.011070998796630566
+  }
+ ],
+ "id_vs_global": [
+  {
+   "snapshot": "2020-01-01",
+   "ipver": 4,
+   "id": 0.050842886041807145,
+   "glob": 0.18262358152586344,
+   "h": -0.4282287832570349
+  },
+  {
+   "snapshot": "2020-01-01",
+   "ipver": 6,
+   "id": 0.02332535885167464,
+   "glob": 0.2294665945035781,
+   "h": -0.6924382577830787
+  },
+  {
+   "snapshot": "2026-12-13",
+   "ipver": 4,
+   "id": 0.9050385038503851,
+   "glob": 0.7080048104532771,
+   "h": 0.5152306677028886
+  },
+  {
+   "snapshot": "2026-12-13",
+   "ipver": 6,
+   "id": 0.9275256222547584,
+   "glob": 0.8329991744309471,
+   "h": 0.2968182825210617
+  }
+ ],
+ "rank": {
+  "2020-01-01": [
+   "SG",
+   "PH",
+   "TH",
+   "MY",
+   "VN",
+   "ID"
+  ],
+  "2021-01-01": [
+   "MY",
+   "PH",
+   "SG",
+   "TH",
+   "ID",
+   "VN"
+  ],
+  "2022-01-01": [
+   "PH",
+   "MY",
+   "ID",
+   "SG",
+   "TH",
+   "VN"
+  ],
+  "2023-01-01": [
+   "PH",
+   "ID",
+   "MY",
+   "SG",
+   "VN",
+   "TH"
+  ],
+  "2024-01-01": [
+   "VN",
+   "PH",
+   "ID",
+   "MY",
+   "SG",
+   "TH"
+  ],
+  "2025-01-01": [
+   "VN",
+   "PH",
+   "ID",
+   "SG",
+   "MY",
+   "TH"
+  ],
+  "2026-01-01": [
+   "VN",
+   "ID",
+   "TH",
+   "PH",
+   "SG",
+   "MY"
+  ],
+  "2026-12-13": [
+   "VN",
+   "PH",
+   "TH",
+   "ID",
+   "SG",
+   "MY"
+  ]
+ },
+ "meta": [
+  {
+   "snapshot": "2020-01-01",
+   "tals": "afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal",
+   "vrps": 126414,
+   "routes_v4": 54191,
+   "routes_v6": 6993,
+   "as_set_skipped": 122,
+   "id_registered_asn": 1755,
+   "id_asn_originating": 1208
+  },
+  {
+   "snapshot": "2021-01-01",
+   "tals": "afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal",
+   "vrps": 214013,
+   "routes_v4": 57281,
+   "routes_v6": 7455,
+   "as_set_skipped": 113,
+   "id_registered_asn": 2060,
+   "id_asn_originating": 1451
+  },
+  {
+   "snapshot": "2022-01-01",
+   "tals": "afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal",
+   "vrps": 297861,
+   "routes_v4": 60213,
+   "routes_v6": 10947,
+   "as_set_skipped": 98,
+   "id_registered_asn": 2460,
+   "id_asn_originating": 1689
+  },
+  {
+   "snapshot": "2023-01-01",
+   "tals": "afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal",
+   "vrps": 390658,
+   "routes_v4": 64066,
+   "routes_v6": 12801,
+   "as_set_skipped": 88,
+   "id_registered_asn": 2863,
+   "id_asn_originating": 1980
+  },
+  {
+   "snapshot": "2024-01-01",
+   "tals": "afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal",
+   "vrps": 497317,
+   "routes_v4": 67939,
+   "routes_v6": 18039,
+   "as_set_skipped": 66,
+   "id_registered_asn": 3146,
+   "id_asn_originating": 2195
+  },
+  {
+   "snapshot": "2025-01-01",
+   "tals": "afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal",
+   "vrps": 639861,
+   "routes_v4": 70714,
+   "routes_v6": 18240,
+   "as_set_skipped": 53,
+   "id_registered_asn": 3446,
+   "id_asn_originating": 2463
+  },
+  {
+   "snapshot": "2026-01-01",
+   "tals": "afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal",
+   "vrps": 786839,
+   "routes_v4": 72419,
+   "routes_v6": 19963,
+   "as_set_skipped": 33,
+   "id_registered_asn": 3731,
+   "id_asn_originating": 2648
+  },
+  {
+   "snapshot": "2026-12-13",
+   "tals": "afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal",
+   "vrps": 1046253,
+   "routes_v4": 79435,
+   "routes_v6": 20998,
+   "as_set_skipped": 26,
+   "id_registered_asn": 4102,
+   "id_asn_originating": 2955
+  }
+ ]
+}

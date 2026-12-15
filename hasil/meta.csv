@@ -1,0 +1,9 @@
+snapshot,tals,vrps,routes_v4,routes_v6,as_set_skipped,id_registered_asn,id_asn_originating
+2020-01-01,afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal,126414,54191,6993,122,1755,1208
+2021-01-01,afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal,214013,57281,7455,113,2060,1451
+2022-01-01,afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal,297861,60213,10947,98,2460,1689
+2023-01-01,afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal,390658,64066,12801,88,2863,1980
+2024-01-01,afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal,497317,67939,18039,66,3146,2195
+2025-01-01,afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal,639861,70714,18240,53,3446,2463
+2026-01-01,afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal,786839,72419,19963,33,3731,2648
+2026-12-13,afrinic.tal;apnic.tal;arin.tal;lacnic.tal;ripencc.tal,1046253,79435,20998,26,4102,2955
