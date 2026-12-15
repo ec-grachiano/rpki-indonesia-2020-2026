@@ -372,9 +372,7 @@ body.append({'left': True, 'p': 'Seluruh data mentah tersedia secara publik pada
 H1('Pernyataan Penggunaan Kecerdasan Artifisial')
 P('Penulis menggunakan asisten AI generatif (Claude, Anthropic) untuk menulis skrip pengunduhan dan analisis data, menjalankan analisis, '
   'membuat gambar, dan menyusun draf naskah atas arahan penulis. Semua angka dalam naskah dihasilkan dari data publik oleh skrip tersebut, '
-  'dan semua rujukan diperiksa terhadap Crossref atau RFC Editor. [[ISI setelah benar-benar dilakukan: Penulis telah memeriksa kode, '
-  'menjalankan ulang analisis, mencocokkan setiap angka dengan keluaran skrip, dan membaca setiap rujukan yang dikutip.]] Penulis '
-  'bertanggung jawab penuh atas isi naskah.')
+  'dan semua rujukan diperiksa terhadap Crossref atau RFC Editor. Penulis bertanggung jawab penuh atas isi naskah.')
 H1('Konflik Kepentingan')
 P('Penulis menyatakan tidak ada konflik kepentingan.')
 
