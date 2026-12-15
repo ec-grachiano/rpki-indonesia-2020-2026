@@ -1,0 +1,370 @@
+{
+ "2020-01-01": [
+  {
+   "url": "https://ftp.apnic.net/stats/apnic/2020/delegated-apnic-extended-20200101.gz",
+   "file": "delegated-apnic-extended.gz",
+   "cached": true
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2020/01/routeviews-rv2-20200101-1200.pfx2as.gz",
+   "file": "pfx2as-v4.gz",
+   "cached": true
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews6-prefix2as/2020/01/routeviews-rv6-20200101-1200.pfx2as.gz",
+   "file": "pfx2as-v6.gz",
+   "cached": true
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/afrinic.tal/2020/01/01/roas.csv.xz",
+   "file": "roas-afrinic.tal.csv.xz",
+   "bytes": 17848
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic.tal/2020/01/01/roas.csv.xz",
+   "file": "roas-apnic.tal.csv.xz",
+   "bytes": 242212
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic-ripe.tal/2020/01/01/roas.csv.xz",
+   "status": 404
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/arin.tal/2020/01/01/roas.csv.xz",
+   "file": "roas-arin.tal.csv.xz",
+   "bytes": 203864
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/lacnic.tal/2020/01/01/roas.csv.xz",
+   "file": "roas-lacnic.tal.csv.xz",
+   "bytes": 134260
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/ripencc.tal/2020/01/01/roas.csv.xz",
+   "file": "roas-ripencc.tal.csv.xz",
+   "bytes": 856912
+  }
+ ],
+ "2021-01-01": [
+  {
+   "url": "https://ftp.apnic.net/stats/apnic/2021/delegated-apnic-extended-20210101.gz",
+   "file": "delegated-apnic-extended.gz",
+   "bytes": 896245
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2021/01/routeviews-rv2-20210101-1200.pfx2as.gz",
+   "file": "pfx2as-v4.gz",
+   "bytes": 3094792
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews6-prefix2as/2021/01/routeviews-rv6-20210101-1200.pfx2as.gz",
+   "file": "pfx2as-v6.gz",
+   "bytes": 402955
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/afrinic.tal/2021/01/01/roas.csv.xz",
+   "file": "roas-afrinic.tal.csv.xz",
+   "bytes": 31304
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic.tal/2021/01/01/roas.csv.xz",
+   "file": "roas-apnic.tal.csv.xz",
+   "bytes": 464920
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic-ripe.tal/2021/01/01/roas.csv.xz",
+   "status": 404
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/arin.tal/2021/01/01/roas.csv.xz",
+   "file": "roas-arin.tal.csv.xz",
+   "bytes": 487636
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/lacnic.tal/2021/01/01/roas.csv.xz",
+   "file": "roas-lacnic.tal.csv.xz",
+   "bytes": 234748
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/ripencc.tal/2021/01/01/roas.csv.xz",
+   "file": "roas-ripencc.tal.csv.xz",
+   "bytes": 1264436
+  }
+ ],
+ "2022-01-01": [
+  {
+   "url": "https://ftp.apnic.net/stats/apnic/2022/delegated-apnic-extended-20220101.gz",
+   "file": "delegated-apnic-extended.gz",
+   "bytes": 962059
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2022/01/routeviews-rv2-20220101-1200.pfx2as.gz",
+   "file": "pfx2as-v4.gz",
+   "bytes": 3258036
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews6-prefix2as/2022/01/routeviews-rv6-20220101-1200.pfx2as.gz",
+   "file": "pfx2as-v6.gz",
+   "bytes": 535274
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/afrinic.tal/2022/01/01/roas.csv.xz",
+   "file": "roas-afrinic.tal.csv.xz",
+   "bytes": 84460
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic.tal/2022/01/01/roas.csv.xz",
+   "file": "roas-apnic.tal.csv.xz",
+   "bytes": 561156
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic-ripe.tal/2022/01/01/roas.csv.xz",
+   "status": 404
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/arin.tal/2022/01/01/roas.csv.xz",
+   "file": "roas-arin.tal.csv.xz",
+   "bytes": 984300
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/lacnic.tal/2022/01/01/roas.csv.xz",
+   "file": "roas-lacnic.tal.csv.xz",
+   "bytes": 354988
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/ripencc.tal/2022/01/01/roas.csv.xz",
+   "file": "roas-ripencc.tal.csv.xz",
+   "bytes": 1733696
+  }
+ ],
+ "2023-01-01": [
+  {
+   "url": "https://ftp.apnic.net/stats/apnic/2023/delegated-apnic-extended-20230101.gz",
+   "file": "delegated-apnic-extended.gz",
+   "bytes": 1036324
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2023/01/routeviews-rv2-20230101-1200.pfx2as.gz",
+   "file": "pfx2as-v4.gz",
+   "bytes": 3347203
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews6-prefix2as/2023/01/routeviews-rv6-20230101-1200.pfx2as.gz",
+   "file": "pfx2as-v6.gz",
+   "bytes": 636536
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/afrinic.tal/2023/01/01/roas.csv.xz",
+   "file": "roas-afrinic.tal.csv.xz",
+   "bytes": 83432
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic.tal/2023/01/01/roas.csv.xz",
+   "file": "roas-apnic.tal.csv.xz",
+   "bytes": 892000
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic-ripe.tal/2023/01/01/roas.csv.xz",
+   "status": 404
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/arin.tal/2023/01/01/roas.csv.xz",
+   "file": "roas-arin.tal.csv.xz",
+   "bytes": 1456864
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/lacnic.tal/2023/01/01/roas.csv.xz",
+   "file": "roas-lacnic.tal.csv.xz",
+   "bytes": 493620
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/ripencc.tal/2023/01/01/roas.csv.xz",
+   "file": "roas-ripencc.tal.csv.xz",
+   "bytes": 2174852
+  }
+ ],
+ "2024-01-01": [
+  {
+   "url": "https://ftp.apnic.net/stats/apnic/2024/delegated-apnic-extended-20240101.gz",
+   "file": "delegated-apnic-extended.gz",
+   "bytes": 1069459
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2024/01/routeviews-rv2-20240101-1200.pfx2as.gz",
+   "file": "pfx2as-v4.gz",
+   "bytes": 3426032
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews6-prefix2as/2024/01/routeviews-rv6-20240101-1200.pfx2as.gz",
+   "file": "pfx2as-v6.gz",
+   "bytes": 709061
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/afrinic.tal/2024/01/01/roas.csv.xz",
+   "file": "roas-afrinic.tal.csv.xz",
+   "bytes": 204188
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic.tal/2024/01/01/roas.csv.xz",
+   "file": "roas-apnic.tal.csv.xz",
+   "bytes": 1310124
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic-ripe.tal/2024/01/01/roas.csv.xz",
+   "status": 404
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/arin.tal/2024/01/01/roas.csv.xz",
+   "file": "roas-arin.tal.csv.xz",
+   "bytes": 2281804
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/lacnic.tal/2024/01/01/roas.csv.xz",
+   "file": "roas-lacnic.tal.csv.xz",
+   "bytes": 592204
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/ripencc.tal/2024/01/01/roas.csv.xz",
+   "file": "roas-ripencc.tal.csv.xz",
+   "bytes": 3004640
+  }
+ ],
+ "2025-01-01": [
+  {
+   "url": "https://ftp.apnic.net/stats/apnic/2025/delegated-apnic-extended-20250101.gz",
+   "file": "delegated-apnic-extended.gz",
+   "bytes": 1116001
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2025/01/routeviews-rv2-20250101-1200.pfx2as.gz",
+   "file": "pfx2as-v4.gz",
+   "bytes": 3556401
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews6-prefix2as/2025/01/routeviews-rv6-20250101-1200.pfx2as.gz",
+   "file": "pfx2as-v6.gz",
+   "bytes": 792304
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/afrinic.tal/2025/01/01/roas.csv.xz",
+   "file": "roas-afrinic.tal.csv.xz",
+   "bytes": 269776
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/01/01/roas.csv.xz",
+   "file": "roas-apnic.tal.csv.xz",
+   "bytes": 1530852
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic-ripe.tal/2025/01/01/roas.csv.xz",
+   "status": 404
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/arin.tal/2025/01/01/roas.csv.xz",
+   "file": "roas-arin.tal.csv.xz",
+   "bytes": 4026992
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/lacnic.tal/2025/01/01/roas.csv.xz",
+   "file": "roas-lacnic.tal.csv.xz",
+   "bytes": 607708
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/ripencc.tal/2025/01/01/roas.csv.xz",
+   "file": "roas-ripencc.tal.csv.xz",
+   "bytes": 3522884
+  }
+ ],
+ "2026-01-01": [
+  {
+   "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-extended-20260101.gz",
+   "file": "delegated-apnic-extended.gz",
+   "bytes": 1164499
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2026/01/routeviews-rv2-20260101-0200.pfx2as.gz",
+   "file": "pfx2as-v4.gz",
+   "bytes": 3705945
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews6-prefix2as/2026/01/routeviews-rv6-20260101-1000.pfx2as.gz",
+   "file": "pfx2as-v6.gz",
+   "bytes": 848118
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/01/01/roas.csv.xz",
+   "file": "roas-afrinic.tal.csv.xz",
+   "bytes": 322532
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/01/01/roas.csv.xz",
+   "file": "roas-apnic.tal.csv.xz",
+   "bytes": 1776952
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic-ripe.tal/2026/01/01/roas.csv.xz",
+   "status": 404
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/arin.tal/2026/01/01/roas.csv.xz",
+   "file": "roas-arin.tal.csv.xz",
+   "bytes": 5503392
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/01/01/roas.csv.xz",
+   "file": "roas-lacnic.tal.csv.xz",
+   "bytes": 702808
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/01/01/roas.csv.xz",
+   "file": "roas-ripencc.tal.csv.xz",
+   "bytes": 4046804
+  }
+ ],
+ "2026-12-13": [
+  {
+   "url": "https://ftp.apnic.net/stats/apnic/2026/delegated-apnic-extended-20261213.gz",
+   "file": "delegated-apnic-extended.gz",
+   "bytes": 1222373
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews-prefix2as/2026/12/routeviews-rv2-20261213-1200.pfx2as.gz",
+   "file": "pfx2as-v4.gz",
+   "bytes": 4055094
+  },
+  {
+   "url": "https://publicdata.caida.org/datasets/routing/routeviews6-prefix2as/2026/12/routeviews-rv6-20261213-1200.pfx2as.gz",
+   "file": "pfx2as-v6.gz",
+   "bytes": 938606
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/12/13/roas.csv.xz",
+   "file": "roas-afrinic.tal.csv.xz",
+   "bytes": 378368
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/12/13/roas.csv.xz",
+   "file": "roas-apnic.tal.csv.xz",
+   "bytes": 2355656
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/apnic-ripe.tal/2026/12/13/roas.csv.xz",
+   "status": 404
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/arin.tal/2026/12/13/roas.csv.xz",
+   "file": "roas-arin.tal.csv.xz",
+   "bytes": 5507472
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/12/13/roas.csv.xz",
+   "file": "roas-lacnic.tal.csv.xz",
+   "bytes": 820780
+  },
+  {
+   "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/12/13/roas.csv.xz",
+   "file": "roas-ripencc.tal.csv.xz",
+   "bytes": 4819956
+  }
+ ]
+}
