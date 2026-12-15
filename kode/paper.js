@@ -89,7 +89,7 @@ function body(blocks, width) {
     if (typeof b === 'string') { outp.push(para(b, { firstLine: true })); continue; }
     if (b.h1) outp.push(para(b.h1, { size: 28, bold: true, align: AlignmentType.LEFT, before: 200, after: 100, keepNext: true }));
     else if (b.h2) outp.push(para(b.h2, { size: 24, bold: true, align: AlignmentType.LEFT, before: 120, after: 60, keepNext: true }));
-    else if (b.p) outp.push(para(b.p, { firstLine: b.indent !== false }));
+    else if (b.p) outp.push(para(b.p, { firstLine: b.indent !== false, align: b.left ? AlignmentType.LEFT : undefined }));
     else if (b.eq) outp.push(para(b.eq, { align: AlignmentType.CENTER, before: 60, after: 60 }));
     else if (b.bullets) b.bullets.forEach((t) => outp.push(new Paragraph({ numbering: { reference: 'bul', level: 0 }, children: runs(t), alignment: AlignmentType.JUSTIFIED, spacing: { after: 0, line: 252 } })));
     else if (b.table) {

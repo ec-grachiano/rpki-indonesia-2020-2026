@@ -367,8 +367,8 @@ P(f'Penelitian ini mengukur adopsi RPKI di Indonesia selama 2020–2026 hanya da
   'Indonesia, memakai lebih banyak kolektor rute, dan menambah resolusi waktu menjadi bulanan.')
 
 H1('Ketersediaan Data dan Kode')
-P('Seluruh data mentah tersedia secara publik pada arsip APNIC, CAIDA, dan RIPE NCC yang dirujuk. Skrip pengunduhan, validasi, analisis, '
-  'dan pembuatan gambar, beserta daftar URL setiap berkas dan data turunan (tabel CSV), tersedia di [[ISI: tautan repositori dan DOI Zenodo]].')
+body.append({'left': True, 'p': 'Seluruh data mentah tersedia secara publik pada arsip APNIC, CAIDA, dan RIPE NCC yang dirujuk. Skrip pengunduhan, validasi, analisis, '
+  'dan pembuatan gambar, beserta daftar URL setiap berkas dan data turunan (tabel CSV), tersedia di https://github.com/ec-grachiano/rpki-indonesia-2020-2026.'})
 H1('Pernyataan Penggunaan Kecerdasan Artifisial')
 P('Penulis menggunakan asisten AI generatif (Claude, Anthropic) untuk menulis skrip pengunduhan dan analisis data, menjalankan analisis, '
   'membuat gambar, dan menyusun draf naskah atas arahan penulis. Semua angka dalam naskah dihasilkan dari data publik oleh skrip tersebut, '
